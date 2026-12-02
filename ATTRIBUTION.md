@@ -28,6 +28,9 @@ how real files behave, and its results were compared with theirs.
 | `docs/images/reading.png` | MailCraft contributors | Screenshot of MailCraft's own sample mailbox | MIT OR Apache-2.0 |
 | `docs/images/search-dark.png` | MailCraft contributors | Screenshot of MailCraft's own sample mailbox | MIT OR Apache-2.0 |
 | `docs/images/compose.png` | MailCraft contributors | Screenshot of MailCraft's own sample mailbox | MIT OR Apache-2.0 |
+| `docs/images/sample-inbox.png` | MailCraft contributors | Screenshot of this copy running the sample mailbox (`mailcraft --sample`) | MIT OR Apache-2.0 |
+| `docs/images/sample-reply.png` | MailCraft contributors | Screenshot of this copy running the sample mailbox (`mailcraft --sample`) | MIT OR Apache-2.0 |
+| `docs/images/sample-search.png` | MailCraft contributors | Screenshot of this copy running the sample mailbox (`mailcraft --sample`) | MIT OR Apache-2.0 |
 | `assets/app-icon/hicolor/128x128/apps/io.github.zidan44.MailCraft.png` | MailCraft contributors | Rendered by `cargo xtask icons` (`xtask/src/icons.rs`) | MIT OR Apache-2.0 |
 | `assets/app-icon/hicolor/16x16/apps/io.github.zidan44.MailCraft.png` | MailCraft contributors | Rendered by `cargo xtask icons` (`xtask/src/icons.rs`) | MIT OR Apache-2.0 |
 | `assets/app-icon/hicolor/24x24/apps/io.github.zidan44.MailCraft.png` | MailCraft contributors | Rendered by `cargo xtask icons` (`xtask/src/icons.rs`) | MIT OR Apache-2.0 |
