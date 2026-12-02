@@ -1,0 +1,31 @@
+MailCraft
+Copyright (c) 2026 Zinadin Zidan and the MailCraft contributors
+
+This product includes software developed by Zinadin Zidan and the MailCraft
+contributors.
+
+Original project: https://github.com/ZIDAN44/mailcraft
+
+The original work is licensed under the MIT License or the Apache License,
+Version 2.0. Copies of those licenses are in LICENSE-MIT and LICENSE-APACHE.
+Those files are unchanged in this distribution.
+
+Modifications by Transformaiton.com, 2026
+
+Transformaiton.com (https://transformaiton.com/, info@transformaiton.com)
+changed or added the following files in this public copy, so that the
+repository reads as a customer guide. The mail program's source code is
+unchanged.
+
+  README.md        Rewritten as an English customer guide.
+  docs/INSTALL.md                 Added. Step-by-step install.
+  docs/USAGE.md                   Added. Everyday use of the program.
+  docs/images/sample-inbox.png    Added. This copy, sample mailbox, light theme.
+  docs/images/sample-reply.png    Added. This copy, a reply in the sample mailbox.
+  docs/images/sample-search.png   Added. This copy, a search in the dark theme.
+  ATTRIBUTION.md                  Rows added for those three screenshots.
+  NOTICE                          Added, to keep the original copyright with these notes.
+
+Transformaiton.com is not affiliated with or endorsed by Zinadin Zidan or
+the MailCraft contributors. Microsoft Outlook is a trademark of Microsoft.
+MailCraft is not affiliated with Microsoft.
