@@ -248,13 +248,12 @@ Test builds update themselves ([how test builds update](updates.md)). These part
 - **Impact:** Its files and links come from the mail with them that's on this computer, the
   newest 300 messages; mail not downloaded yet (an account kept online only) isn't counted, and
   it says how many. Its search finds a word of a message's text in those 300; older mail by its
-  subject, names and first lines. The web addresses in their signature are shown, not offered
-  for their contact; only the newest of their messages with a signature is read. Someone
-  writing from an address their contact doesn't have shows apart.
+  subject, names and first lines. Only the newest of their messages with a signature is read
+  for the numbers and web addresses offered for their contact. Someone writing from an address
+  their contact doesn't have shows apart.
 - **Workaround:** Open a message to download it. Add their other addresses to their contact to
   see them as one person.
-- **Cause:** It's made from what's on this computer, nothing asked of a server. The contact form
-  has Outlook's places for phone numbers, not yet one for a web page.
+- **Cause:** It's made from what's on this computer, nothing asked of a server.
 
 ### 20. AI agents: what isn't done yet
 
@@ -448,27 +447,18 @@ Test builds update themselves ([how test builds update](updates.md)). These part
 
 ### 36. The message list's columns: what isn't done yet
 
-- **Impact:** The single-line list's columns can't be put in another order, nor widened from the
-  keyboard, and the two-line list has none, as in Outlook (#345). Mail of a Microsoft 365 account
-  through Graph shows no size. Columns Outlook has beyond the eight (To, Sent, Due date, Mailbox
-  and more) aren't there.
-- **Workaround:** The columns are chosen from the keyboard in **By Date ⏷ › Columns**, and a
-  width can be given with `view.listColumns` (`{"column": "from", "width": 200}`).
-- **Cause:** The columns stand in one order and the headers aren't keyboard stops (the list is
-  one stop, issue #175); widths are dragged with the pointer. Graph's messages don't say their size
+- **Impact:** The single-line list's columns can't be moved or widened from the keyboard, and the
+  two-line list has none, as in Outlook (#345). Mail of a Microsoft 365 account through Graph
+  shows no size. Columns Outlook has beyond MailCraft's nine (To, Sent, Due date, Mailbox and
+  more) aren't there.
+- **Workaround:** The columns are chosen from the keyboard in **By Date ⏷ › Columns**, and an
+  order or a width can be given with `view.listColumns` (`{"order": ["subject", "from"]}`,
+  `{"column": "from", "width": 200}`).
+- **Cause:** The headers aren't keyboard stops (the list is one stop, issue #175): a column is
+  moved and widened with the pointer, from its header. Graph's messages don't say their size
   unless asked for an extended property for each one, which hasn't been tried on a tenant.
 
-### 37. Files written into a message's text (uuencode)
-
-- **Impact:** A file an old mail program or a script wrote into the text itself, between
-  `begin 644 name` and `end` lines (uuencode), isn't listed as an attachment: its lines show as
-  text (found with #260).
-- **Workaround:** Save the message (**File › Save as**, an `.eml` file) and decode it
-  with a uudecode tool.
-- **Cause:** MailCraft reads the files MIME carries (RFC 2045–2049); uuencode came before MIME
-  and has no header to find it by.
-
-### 38. A contact's details: what isn't done yet
+### 37. A contact's details: what isn't done yet
 
 - **Impact:** On an Exchange account (EWS or Microsoft 365), a contact's middle name, prefix,
   suffix, nickname, department, profession, web pages, IM addresses and anniversary aren't read
@@ -485,7 +475,7 @@ Test builds update themselves ([how test builds update](updates.md)). These part
   server that holds only 3.0 may refuse one asked for in 4.0 (RFC 6352), which hasn't been tried
   on each.
 
-### 39. Drawn by the processor: costly frames
+### 38. Drawn by the processor: costly frames
 
 - **Impact:** On a Windows PC where DirectX 12 offers no graphics card (no driver from the card's
   maker, a card too old for DirectX 12, Remote Desktop), Windows' software renderer draws the

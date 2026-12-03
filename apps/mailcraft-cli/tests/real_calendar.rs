@@ -21,6 +21,14 @@ mod lengths;
 #[path = "real_calendar/ews_groups.rs"]
 mod ews_groups;
 
+/// An invitation arriving on Exchange, put in the calendar by the server (issue #364).
+#[path = "real_calendar/ews_invites.rs"]
+mod ews_invites;
+
+/// A series' time zone on Exchange, both ways (issue #365).
+#[path = "real_calendar/ews_zones.rs"]
+mod ews_zones;
+
 /// Other people's times and a meeting handed on, on a CalDAV server that schedules.
 #[path = "real_calendar/scheduling.rs"]
 mod scheduling;

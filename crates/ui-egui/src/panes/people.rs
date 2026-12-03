@@ -143,7 +143,7 @@ fn books(s: &Session, st: &mut UiState, ui: &mut Ui) {
         .accounts
         .iter()
         .filter_map(|a| s.pim.get(&a.config.id).map(|p| (a, p)))
-        .flat_map(|(a, p)| p.books.iter().map(move |b| (a.config.id.clone(), b.clone(), a.config.email.clone())))
+        .flat_map(|(a, p)| p.books.iter().map(move |b| (a.config.id.clone(), b.clone(), s.account_heading(&a.config.id))))
         .collect();
     if all.len() < 2 {
         if st.people_book.is_some() {
@@ -199,8 +199,12 @@ pub fn nav(s: &Session, st: &mut UiState, ui: &mut Ui, acts: &mut Vec<Action>) {
     if people.at.is_empty() {
         ui.label(RichText::new(tl!(if st.people_query.trim().is_empty() { "No contacts yet." } else { "No one matches." })).color(t.faint));
     }
+    // How many are shown (the book chosen, the search typed), in every layout: each card of a
+    // person in two books counts, as each is listed.
+    let n = people.at.len();
+    let count = if n == 1 { tl!("1 person").to_string() } else { tf!("{n} people", n = crate::i18n::number(u64::try_from(n).unwrap_or(u64::MAX))) };
+    ui.label(RichText::new(count).color(t.faint).small());
     if st.people_view != PeopleView::People {
-        ui.label(RichText::new(tf!("{n} people", n = people.at.len())).color(t.faint).small());
         return;
     }
     // Outlook's A–Z index beside the list: a letter jumps to the first name under it.
@@ -459,7 +463,7 @@ pub fn show(s: &Session, st: &mut UiState, ui: &mut Ui, acts: &mut Vec<Action>) 
             }
             ui.add_space(14.0);
             if let Some(a) = s.account(p.account) {
-                ui.label(RichText::new(tf!("In the address book of {account}", account = a.config.email)).color(t.faint).small());
+                ui.label(RichText::new(tf!("In the address book of {account}", account = s.account_heading(&a.config.id))).color(t.faint).small());
             }
         });
     });
